@@ -1,0 +1,5 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Si VITE_SITE_URL est défini au build, le plugin Vite ajoute Sitemap: …/sitemap.xml ici.

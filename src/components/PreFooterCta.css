@@ -1,0 +1,131 @@
+/* Bandeau « Prêt à découvrir nos vins ? » — section indépendante (pas dans <footer>) */
+
+.pre-footer-cta {
+  position: relative;
+  overflow: hidden;
+  min-height: clamp(220px, 32vw, 320px);
+  display: flex;
+  align-items: center;
+}
+
+.pre-footer-cta__bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/assets/pre-footer-cta-bg.png');
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
+  transform: scale(1.02);
+  filter: brightness(0.45);
+}
+
+.pre-footer-cta__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(8, 5, 7, 0.88) 0%,
+    rgba(8, 5, 7, 0.55) 45%,
+    rgba(8, 5, 7, 0.72) 100%
+  );
+}
+
+.pre-footer-cta__inner {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md) var(--space-xl);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pre-footer-cta__text {
+  flex: 1 1 280px;
+  max-width: 520px;
+}
+
+.pre-footer-cta__title {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.pre-footer-cta__lead {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+  color: rgba(245, 240, 232, 0.88);
+  line-height: 1.55;
+}
+
+.pre-footer-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.pre-footer-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.35rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 4px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.pre-footer-cta__btn:hover {
+  color: inherit;
+  transform: translateY(-1px);
+}
+
+.pre-footer-cta__icon {
+  flex-shrink: 0;
+}
+
+.pre-footer-cta__btn--primary {
+  background: var(--color-wine);
+  color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 20px rgba(107, 28, 46, 0.45);
+}
+
+.pre-footer-cta__btn--primary:hover {
+  background: #7d2438;
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(107, 28, 46, 0.55);
+}
+
+.pre-footer-cta__btn--outline {
+  background: #0a0708;
+  color: #fff;
+  border: 1px solid var(--color-accent);
+}
+
+.pre-footer-cta__btn--outline:hover {
+  background: rgba(201, 169, 98, 0.12);
+  color: #fff;
+  border-color: #e4d4a8;
+}

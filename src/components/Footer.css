@@ -1,0 +1,173 @@
+/* Pied de page — colonnes + copyright (la bannière « Prêt à découvrir… » est dans PreFooterCta) */
+
+.site-footer {
+  border-top: none;
+  padding: 0;
+  background: transparent;
+}
+
+/* ——— Bloc principal ——— */
+.footer-main {
+  background: #121212;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  border-top: 1px solid rgba(201, 169, 98, 0.12);
+}
+
+.footer-main__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  gap: var(--space-lg) var(--space-xl);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-col--brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: minmax(180px, 1.15fr) repeat(4, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .footer-col--brand {
+    grid-column: auto;
+  }
+}
+
+.footer-col__title {
+  margin: 0 0 var(--space-md);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  letter-spacing: 0.04em;
+}
+
+.footer-col__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footer-col__link {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: rgba(245, 240, 232, 0.92);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-col__link:hover {
+  color: var(--color-accent);
+}
+
+.footer-brand {
+  display: inline-block;
+  margin-bottom: var(--space-sm);
+}
+
+.footer-brand__logo {
+  width: clamp(140px, 22vw, 200px);
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-brand__tagline {
+  margin: 0;
+  max-width: 260px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: rgba(245, 240, 232, 0.85);
+}
+
+.footer-contact {
+  margin: 0;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.footer-contact__row {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: rgba(245, 240, 232, 0.88);
+}
+
+.footer-contact__row a {
+  color: rgba(245, 240, 232, 0.92);
+  text-decoration: none;
+}
+
+.footer-contact__row a:hover {
+  color: var(--color-accent);
+}
+
+.footer-col__icon {
+  flex-shrink: 0;
+  margin-top: 0.12rem;
+  color: var(--color-accent);
+  opacity: 0.95;
+}
+
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.footer-social__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--color-accent);
+  background: rgba(18, 18, 18, 0.9);
+  color: var(--color-accent);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.footer-social__btn:hover {
+  background: rgba(201, 169, 98, 0.18);
+  color: #f5f0e8;
+  transform: translateY(-2px);
+}
+
+/* ——— Copyright ——— */
+.footer-legal {
+  background: #0e0e0e;
+  padding: var(--space-sm) var(--space-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-legal__text {
+  margin: 0;
+  text-align: center;
+  font-size: 0.78rem;
+  color: rgba(168, 152, 140, 0.85);
+  letter-spacing: 0.02em;
+}
