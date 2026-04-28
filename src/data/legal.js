@@ -10,7 +10,7 @@ export const legal = {
   siret: '912 345 678 00012',
   tva: 'FR 91 234 567 890',
   director: 'La personne physique ou morale ayant qualité de président de SOCAVIN SAS',
-  email: 'socavincam@gmail.com',
+  email: 'direction@socavin.com',
   phoneTel: '+237691964113',
   phoneDisplay: '(+237) 691964113',
   openingHours: 'Lundi à samedi · 9h — 18h',
